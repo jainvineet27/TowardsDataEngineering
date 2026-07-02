@@ -149,4 +149,9 @@ $ grep <wordYouWantToFind> <fileName.txt>
 ```bash
 !head -5 file_name.csv
 ```
+#### <a name="script"></a> ecord a terminal session using script
+```bash
+script script /tmp/$(date +%Y_%m_%d).txt
+```
+
 
